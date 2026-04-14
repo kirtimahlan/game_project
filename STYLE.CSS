@@ -1,0 +1,48 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: #0b4ce4;
+    color: white;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background: #93b6ef;
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.cell:hover {
+    background: #507cb9;
+}
+
+#status {
+    font-size: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #6abbde;
+    border: none;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+}
